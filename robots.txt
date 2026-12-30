@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avinashk08408.github.io/ctx-website/sitemap.xml
